@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Library Management</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #f5f5f5;
+        margin: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+
+    .container {
+        width: 350px;
+        background: #ffffff;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+        text-align: center;
+        margin-bottom: 20px;
+        color: #333;
+    }
+
+    /* SINGLE COLOR BUTTON STYLE */
+    .btn {
+        width: 100%;
+        padding: 12px;
+        margin: 8px 0;
+        border: none;
+        border-radius: 25px;
+        background: #4a5568;   /* 🔥 single color */
+        color: white;
+        font-size: 16px;
+        cursor: pointer;
+    }
+
+    .btn:hover {
+        background: #2d3748;
+    }
+
+    input {
+        width: 100%;
+        padding: 10px;
+        margin: 10px 0;
+        border: none;
+        border-bottom: 2px solid #ccc;
+        outline: none;
+        font-size: 14px;
+    }
+
+    .list {
+        margin-top: 15px;
+        font-size: 14px;
+        color: #333;
+    }
+
+    .item {
+        padding: 10px 0;
+        border-bottom: 1px solid #ddd;
+    }
+
+    .badge {
+        margin-top: 15px;
+        padding: 10px;
+        background: #e2e8f0;
+        border-radius: 20px;
+        text-align: center;
+        font-size: 13px;
+        color: #2d3748;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Library Management</h2>
+
+    <!-- Buttons -->
+    <button class="btn">Available Books</button>
+    <button class="btn">Lent Books</button>
+    <button class="btn">Reserved Books</button>
+
+    <!-- Inputs -->
+    <input type="text" placeholder="Book Title">
+    <input type="text" placeholder="Author">
+
+    <!-- Add Button -->
+    <button class="btn">Add Book</button>
+
+    <!-- Data -->
+    <div class="list">
+        <div class="item">Java Programming by Schildt</div>
+        <div class="item">Android Dev by Phillips</div>
+        <div class="item">Data Structures → Alice (CS001) on 2024-01-10</div>
+        <div class="item">Android Dev reserved by Bob on 2024-01-12</div>
+    </div>
+
+    <!-- Bottom Badge -->
+    <div class="badge">
+        Lent Books: 1 record(s)
+    </div>
+
+</div>
+
+</body>
+</html>
